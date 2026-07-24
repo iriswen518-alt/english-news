@@ -95,6 +95,11 @@ nav svg{width:20px;height:20px}
 .qmeta .cnt{margin-left:auto;font-weight:700}
 .passage{background:#fff;border:1.5px solid var(--line);border-left:4px solid var(--aqua);border-radius:12px;
   padding:13px;font-size:.95rem;line-height:1.7;margin-bottom:14px;color:#33454f}
+.speakrow{display:flex;gap:8px;margin-bottom:14px}
+.speakrow button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1.5px solid var(--aqua);
+  background:var(--aqua-light);color:var(--navy);border-radius:12px;padding:10px 0;font-size:.92rem;font-weight:700;
+  cursor:pointer;font-family:inherit;letter-spacing:1px}
+.speakrow button.speaking{background:var(--navy);color:#fff;border-color:var(--navy)}
 .qtext{font-size:1.05rem;line-height:1.65;font-weight:600;margin-bottom:16px;white-space:pre-wrap}
 .opt-btn{display:flex;gap:10px;align-items:flex-start;width:100%;background:var(--card);border:1.5px solid var(--line);
   border-radius:14px;padding:12px;margin-bottom:10px;font-size:1rem;line-height:1.55;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink)}
@@ -339,6 +344,44 @@ function statCard(lbl, num, unit, color, iconPath){
     lbl + '</div><div class="num">' + num + '<small>' + unit + '</small></div></div>';
 }
 
+/* ---------- 朗讀（裝置內建語音，離線可用） ---------- */
+const SPK_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>';
+let enVoice = null;
+function pickVoice(){
+  if (!('speechSynthesis' in window)) return;
+  const vs = speechSynthesis.getVoices();
+  enVoice = vs.find(v => v.lang === 'en-US' && v.localService) ||
+            vs.find(v => v.lang === 'en-US') ||
+            vs.find(v => v.lang && v.lang.indexOf('en') === 0) || null;
+}
+if ('speechSynthesis' in window){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+function stopSpeak(){
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  document.querySelectorAll('.speakrow button').forEach(b => b.classList.remove('speaking'));
+}
+function speakQuestion(rate){
+  if (!('speechSynthesis' in window) || !session){ alert('這台裝置不支援語音朗讀'); return; }
+  const btn = document.getElementById(rate === 1 ? 'spk-normal' : 'spk-slow');
+  if (btn && btn.classList.contains('speaking')){ stopSpeak(); return; }
+  stopSpeak();
+  const q = session.questions[session.i];
+  const parts = [];
+  if (q.passage) parts.push(q.passage);
+  parts.push(q.q);
+  q.options.forEach((o, i) => parts.push(LETTERS[i] + '. ' + o));
+  const u = new SpeechSynthesisUtterance(parts.join('\n'));
+  u.lang = 'en-US';
+  u.rate = rate;
+  if (enVoice) u.voice = enVoice;
+  u.onend = stopSpeak;
+  u.onerror = stopSpeak;
+  if (btn) btn.classList.add('speaking');
+  speechSynthesis.speak(u);
+}
+
 let session = null;
 function startWeekly(){
   if (!WEEKS.length) return;
@@ -360,6 +403,7 @@ function launch(title, questions){
   renderQuestion();
 }
 function closeQuiz(){
+  stopSpeak();
   document.getElementById('quiz').classList.remove('on');
   session = null;
   render();
@@ -372,6 +416,10 @@ function renderQuestion(){
     '<div class="qmeta"><span class="schip" style="background:' + c.light + ';color:' + c.color + '">' + c.label + '</span>' +
     '<span class="cnt">' + (session.i + 1) + '/' + total + '</span></div>' +
     (q.passage ? '<div class="passage">' + esc(q.passage) + '</div>' : '') +
+    '<div class="speakrow">' +
+    '<button id="spk-normal" onclick="speakQuestion(1)">' + SPK_ICON + '正常朗讀</button>' +
+    '<button id="spk-slow" onclick="speakQuestion(0.65)">' + SPK_ICON + '慢速朗讀</button>' +
+    '</div>' +
     '<div class="qtext">' + esc(q.q) + '</div><div id="opts">';
   q.options.forEach((o, i) => {
     html += '<button class="opt-btn" onclick="pick(' + i + ')"><span class="letter">' + LETTERS[i] + '</span><span>' + esc(o) + '</span></button>';
@@ -407,6 +455,7 @@ function pick(i){
     '<button class="nextbtn" onclick="nextQ()">' + (last ? '看結果' : '下一題') + '</button>';
 }
 function nextQ(){
+  stopSpeak();
   session.picked = null;
   if (session.i + 1 === session.questions.length){ renderResult(); return; }
   session.i++;
