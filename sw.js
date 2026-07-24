@@ -1,4 +1,4 @@
-const CACHE = 'ff-news-v3';
+const CACHE = 'ff-news-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -21,22 +21,9 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-/* weeks.json 用網路優先，每週更新才吃得到新題 */
+/* 全部先回快取秒開，背景默默更新；新題下一次打開就看到 */
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
-  const isData = e.request.url.endsWith('weeks.json');
-  if (isData) {
-    e.respondWith(
-      fetch(e.request)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-          return res;
-        })
-        .catch(() => caches.match(e.request))
-    );
-    return;
-  }
   e.respondWith(
     caches.match(e.request).then((hit) => {
       const net = fetch(e.request)
