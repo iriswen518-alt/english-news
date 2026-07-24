@@ -1,4 +1,4 @@
-const CACHE = 'ff-news-v2';
+const CACHE = 'ff-news-v3';
 const ASSETS = [
   './',
   './index.html',

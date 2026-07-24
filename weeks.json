@@ -1,28 +1,385 @@
 [
-{
- "week": "2026-07-24",
- "label": "07/20 當週",
- "questions": [
-  {"cat":"vocab","q":"\"Taiwan's benchmark index rose 592.91 points, extending a two-session REBOUND.\"  What does \"rebound\" mean here?","options":["A sharp fall in prices","A recovery after a decline","A trading holiday","A type of bond"],"ans":1,"exp":"rebound＝下跌後的反彈、回升。上週台股急跌後連兩天回升，就叫 rebound。動詞、名詞同形：Stocks rebounded.（股市反彈了）"},
-  {"cat":"vocab","q":"\"Bank of America stays BULLISH on memory.\"  If an analyst is \"bullish\", what do they believe?","options":["Prices will fall","Prices will rise","The market will close","Trading should stop"],"ans":1,"exp":"bullish＝看多、樂觀（來自 bull 公牛，牛角向上頂）。相反詞是 bearish（看空，熊掌向下拍）。"},
-  {"cat":"vocab","q":"\"The Fed trimmed its statement, a HAWKISH signal.\"  In central-bank language, \"hawkish\" means favoring…","options":["lower interest rates and easy money","tighter policy to fight inflation","more government spending","a weaker currency"],"ans":1,"exp":"hawkish＝鷹派，主張升息、緊縮來壓通膨；相反是 dovish（鴿派，偏寬鬆）。這兩個字是聯準會新聞的必備單字。"},
-  {"cat":"vocab","q":"\"Alphabet lifted its 2026 CAPITAL-EXPENDITURE guidance.\"  \"Capital expenditure\" (capex) is money a company spends on…","options":["employee salaries","long-term assets like data centers and equipment","dividends to shareholders","daily office supplies"],"ans":1,"exp":"capital expenditure（簡稱 capex）＝資本支出，買設備、蓋資料中心等長期投資。Alphabet 為 AI 加碼 capex 到 1,950～2,050 億美元，市場擔心回收速度，股價反而跌。"},
-  {"cat":"vocab","q":"\"Foreign investors snapped a 13-session selling STREAK.\"  A \"streak\" is…","options":["a series of the same result in a row","a kind of stock","a sudden crash","a price limit"],"ans":0,"exp":"streak＝連續紀錄。selling streak 連續賣超、winning streak 連勝。snap a streak＝中斷連續紀錄。外資連賣13天後首度轉買。"},
-  {"cat":"vocab","q":"\"The company raised its full-year GUIDANCE.\"  In earnings season, \"guidance\" means…","options":["a tour of the company","management's forecast of future results","a government rule","an analyst's salary"],"ans":1,"exp":"guidance＝公司對未來營收/獲利/支出的財測指引。raise/cut guidance（上修/下修財測）常比本季數字更影響股價——市場買的是未來。"},
-  {"cat":"vocab","q":"\"The gift-tax EXEMPTION was held at NT$2.44 million per year.\"  An \"exemption\" is…","options":["an amount free from tax","a penalty for late payment","a type of investment fund","a bank fee"],"ans":0,"exp":"exemption＝免稅額。2026年贈與稅免稅額維持每年244萬元。tax-exempt＝免稅的。"},
-  {"cat":"reading","passage":"Taiwan's benchmark index rose 592.91 points to close at 44,826, extending a two-session rebound as electronics and memory stocks led the advance. DRAM and NOR Flash names Nanya, Winbond and Macronix all locked limit-up, reflecting renewed bargain-hunting across the AI and memory supply chain.","q":"Which group of stocks led the market higher?","options":["Banks and insurers","Electronics and memory stocks","Oil companies","Food and retail"],"ans":1,"exp":"文中 electronics and memory stocks led the advance（電子與記憶體領漲），南亞科、華邦電、旺宏漲停。lead the advance＝領漲。"},
-  {"cat":"reading","passage":"The three major institutional groups net-bought NT$31.94 billion of Taiwan shares, with foreign investors purchasing a net NT$17.34 billion to end a 13-session selling streak. Notably, only one electronics stock ranked among foreigners' top-ten buys, suggesting the reversal was broad-based rather than concentrated in tech.","q":"What did foreign investors do this session?","options":["They sold for the 14th day in a row","They turned to net buying, ending 13 sessions of selling","They only bought electronics stocks","They stopped trading"],"ans":1,"exp":"end a selling streak＝終結連續賣超。且外資前十大買超只有一檔電子股，代表買盤是 broad-based（全面性的），不是只押科技股。"},
-  {"cat":"reading","passage":"Powerchip (PSMC) told its earnings call it lifted DRAM wafer-foundry prices by about 40%-45% in July, framing the moves as part of a structural up-cycle. Management said the pricing benefit will progressively show in revenue and profit from November, with the DRAM supply-demand gap persisting into 2027.","q":"When does management expect the price hikes to show up in profits?","options":["Immediately in July","From November onward","Not until 2028","Never"],"ans":1,"exp":"show in revenue and profit from November＝11月起逐步反映在營收獲利。漲價→財報數字有時間差，這是判斷「利多何時兌現」的關鍵。"},
-  {"cat":"reading","passage":"Alphabet reported Q2 revenue up about 24% year-on-year to roughly US$119.8 billion with Google Cloud sales surging 82%, comfortably topping estimates. Yet shares fell close to 5% after hours after the company lifted its 2026 capital-expenditure guidance to US$195-205 billion.","q":"Why did Alphabet's stock fall even though earnings beat estimates?","options":["Revenue missed expectations","It raised its AI capital-spending plan, worrying investors","Google Cloud lost money","The CEO resigned"],"ans":1,"exp":"營收獲利都 beat（優於預期），但上修 AI 資本支出讓市場擔心「花這麼多錢，賺得回來嗎」。財報好≠股價漲，重點常在 guidance。"},
-  {"cat":"reading","passage":"Crude prices rose roughly 3%, with US benchmark oil climbing to about US$86.85 a barrel and Brent near US$95.47, as escalating geopolitical risk revived supply concerns, including threats to Red Sea shipping and attacks near the Strait of Hormuz.","q":"What pushed oil prices up about 3%?","options":["Higher oil production","Geopolitical risk threatening supply","Falling demand from airlines","A new oil discovery"],"ans":1,"exp":"geopolitical risk（地緣政治風險）威脅供給→供給疑慮→油價漲。supply concerns 是油價新聞最常見的關鍵詞。"},
-  {"cat":"reading","passage":"Bank of America has flipped its Federal Reserve call, now forecasting three 25-basis-point rate hikes in September, October and December 2026 that would lift the federal funds target range to 4.25%-4.50%. The reversal reflects the Fed's shift toward guarding against a second wave of inflation.","q":"What is Bank of America's new forecast for the Fed?","options":["Three rate cuts this year","Three rate hikes by December","No change for two years","Negative interest rates"],"ans":1,"exp":"flip a call＝翻轉預測（原本估降息，改估升息三次）。basis point（bp）＝0.01%，25bp＝一碼。三次升息後利率到4.25%~4.50%。"},
-  {"cat":"reading","passage":"The Chung-Hua Institution for Economic Research (CIER) raised its 2026 Taiwan GDP growth forecast, citing exceptionally strong external demand led by electronics products, whose exports have jumped nearly 60% year-on-year and now account for close to 80% of total shipments.","q":"Why did CIER raise Taiwan's GDP forecast?","options":["Strong tourism","Booming electronics exports","Higher oil prices","A weaker currency"],"ans":1,"exp":"external demand＝外部需求（出口）。電子出口年增近60%、占總出口近80%，出口強→上修GDP。year-on-year（yoy）＝與去年同期相比。"},
-  {"cat":"concept","q":"If the Fed turns hawkish and rates are expected to RISE, what usually happens to existing bond prices?","options":["They rise","They fall","Nothing changes","They double"],"ans":1,"exp":"利率與債券價格反向：市場利率升，舊債的固定利息相對變差，價格就跌。這是債券投資第一原理，也是BofA警告「若升息三次，債股都承壓」的原因。"},
-  {"cat":"concept","q":"Taiwanese stocks like Nanya \"locked LIMIT-UP\". In Taiwan's market, limit-up means the stock…","options":["stopped trading forever","rose 10%, the maximum allowed in one day","fell 10%","was delisted"],"ans":1,"exp":"台股漲跌幅限制±10%，漲到+10%鎖住叫漲停（limit-up），跌停是 limit-down。英文新聞寫台股常用這個詞，美股沒有這個制度。"},
-  {"cat":"concept","q":"Why is foreign investors turning from sellers to buyers watched so closely in Taiwan?","options":["They set the official exchange rate","Their flows are a key market-sentiment signal","They control the government","They pay higher taxes"],"ans":1,"exp":"外資買賣超是台股情緒指標：連13天賣超後轉買，代表資金態度轉向。搭配「買盤分散在非電子股」可判斷是全面回補還是單一族群行情。"},
-  {"cat":"concept","q":"DRAM contract prices are forecast to rise 21% in one quarter. Which companies benefit most directly?","options":["Memory-chip makers","Airlines","Convenience stores","Construction firms"],"ans":0,"exp":"合約價漲、供給又緊（產能轉去HBM/DDR5），記憶體廠（如南亞科等）最直接受惠。判斷框架：漲價→誰賣這個產品→誰受惠。"},
-  {"cat":"concept","q":"Rising oil prices can push up inflation mainly because…","options":["people drive less","transport and production costs rise and pass through to prices","banks print more money","stocks become cheaper"],"ans":1,"exp":"油價→運輸、生產成本→轉嫁到物價，就是「輸入性通膨」。中經院因中東油價上漲把2026 CPI預測上修到約2.02%，正是這條傳導路徑。"},
-  {"cat":"concept","q":"Markets often react more to a company's GUIDANCE than to its reported results because…","options":["past numbers are usually wrong","stock prices reflect expectations about the future","guidance is required by law","results are secret"],"ans":1,"exp":"股價反映的是「未來」預期：本季數字再好，若指引透露未來成本大增或成長放緩，股價照跌——Alphabet 這次就是教科書案例。"}
- ]
-}
+ {
+  "week": "2026-07-24",
+  "label": "07/20 當週",
+  "questions": [
+   {
+    "cat": "vocab",
+    "q": "\"Taiwan's benchmark index rose 592.91 points, extending a two-session REBOUND.\"  What does \"rebound\" mean here?",
+    "options": [
+     "A sharp fall in prices",
+     "A recovery after a decline",
+     "A trading holiday",
+     "A type of bond"
+    ],
+    "ans": 1,
+    "exp": "rebound＝下跌後的反彈、回升。上週台股急跌後連兩天回升，就叫 rebound。動詞、名詞同形：Stocks rebounded.（股市反彈了）"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"Bank of America stays BULLISH on memory.\"  If an analyst is \"bullish\", what do they believe?",
+    "options": [
+     "Prices will fall",
+     "Prices will rise",
+     "The market will close",
+     "Trading should stop"
+    ],
+    "ans": 1,
+    "exp": "bullish＝看多、樂觀（來自 bull 公牛，牛角向上頂）。相反詞是 bearish（看空，熊掌向下拍）。"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"The Fed trimmed its statement, a HAWKISH signal.\"  In central-bank language, \"hawkish\" means favoring…",
+    "options": [
+     "lower interest rates and easy money",
+     "tighter policy to fight inflation",
+     "more government spending",
+     "a weaker currency"
+    ],
+    "ans": 1,
+    "exp": "hawkish＝鷹派，主張升息、緊縮來壓通膨；相反是 dovish（鴿派，偏寬鬆）。這兩個字是聯準會新聞的必備單字。"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"Alphabet lifted its 2026 CAPITAL-EXPENDITURE guidance.\"  \"Capital expenditure\" (capex) is money a company spends on…",
+    "options": [
+     "employee salaries",
+     "long-term assets like data centers and equipment",
+     "dividends to shareholders",
+     "daily office supplies"
+    ],
+    "ans": 1,
+    "exp": "capital expenditure（簡稱 capex）＝資本支出，買設備、蓋資料中心等長期投資。Alphabet 為 AI 加碼 capex 到 1,950～2,050 億美元，市場擔心回收速度，股價反而跌。"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"Foreign investors snapped a 13-session selling STREAK.\"  A \"streak\" is…",
+    "options": [
+     "a series of the same result in a row",
+     "a kind of stock",
+     "a sudden crash",
+     "a price limit"
+    ],
+    "ans": 0,
+    "exp": "streak＝連續紀錄。selling streak 連續賣超、winning streak 連勝。snap a streak＝中斷連續紀錄。外資連賣13天後首度轉買。"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"The company raised its full-year GUIDANCE.\"  In earnings season, \"guidance\" means…",
+    "options": [
+     "a tour of the company",
+     "management's forecast of future results",
+     "a government rule",
+     "an analyst's salary"
+    ],
+    "ans": 1,
+    "exp": "guidance＝公司對未來營收/獲利/支出的財測指引。raise/cut guidance（上修/下修財測）常比本季數字更影響股價——市場買的是未來。"
+   },
+   {
+    "cat": "vocab",
+    "q": "\"The gift-tax EXEMPTION was held at NT$2.44 million per year.\"  An \"exemption\" is…",
+    "options": [
+     "an amount free from tax",
+     "a penalty for late payment",
+     "a type of investment fund",
+     "a bank fee"
+    ],
+    "ans": 0,
+    "exp": "exemption＝免稅額。2026年贈與稅免稅額維持每年244萬元。tax-exempt＝免稅的。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Taiwan's benchmark index rose 592.91 points to close at 44,826, extending a two-session rebound as electronics and memory stocks led the advance. DRAM and NOR Flash names Nanya, Winbond and Macronix all locked limit-up, reflecting renewed bargain-hunting across the AI and memory supply chain.",
+    "q": "Which group of stocks led the market higher?",
+    "options": [
+     "Banks and insurers",
+     "Electronics and memory stocks",
+     "Oil companies",
+     "Food and retail"
+    ],
+    "ans": 1,
+    "exp": "文中 electronics and memory stocks led the advance（電子與記憶體領漲），南亞科、華邦電、旺宏漲停。lead the advance＝領漲。"
+   },
+   {
+    "cat": "reading",
+    "passage": "The three major institutional groups net-bought NT$31.94 billion of Taiwan shares, with foreign investors purchasing a net NT$17.34 billion to end a 13-session selling streak. Notably, only one electronics stock ranked among foreigners' top-ten buys, suggesting the reversal was broad-based rather than concentrated in tech.",
+    "q": "What did foreign investors do this session?",
+    "options": [
+     "They sold for the 14th day in a row",
+     "They turned to net buying, ending 13 sessions of selling",
+     "They only bought electronics stocks",
+     "They stopped trading"
+    ],
+    "ans": 1,
+    "exp": "end a selling streak＝終結連續賣超。且外資前十大買超只有一檔電子股，代表買盤是 broad-based（全面性的），不是只押科技股。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Powerchip (PSMC) told its earnings call it lifted DRAM wafer-foundry prices by about 40%-45% in July, framing the moves as part of a structural up-cycle. Management said the pricing benefit will progressively show in revenue and profit from November, with the DRAM supply-demand gap persisting into 2027.",
+    "q": "When does management expect the price hikes to show up in profits?",
+    "options": [
+     "Immediately in July",
+     "From November onward",
+     "Not until 2028",
+     "Never"
+    ],
+    "ans": 1,
+    "exp": "show in revenue and profit from November＝11月起逐步反映在營收獲利。漲價→財報數字有時間差，這是判斷「利多何時兌現」的關鍵。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Alphabet reported Q2 revenue up about 24% year-on-year to roughly US$119.8 billion with Google Cloud sales surging 82%, comfortably topping estimates. Yet shares fell close to 5% after hours after the company lifted its 2026 capital-expenditure guidance to US$195-205 billion.",
+    "q": "Why did Alphabet's stock fall even though earnings beat estimates?",
+    "options": [
+     "Revenue missed expectations",
+     "It raised its AI capital-spending plan, worrying investors",
+     "Google Cloud lost money",
+     "The CEO resigned"
+    ],
+    "ans": 1,
+    "exp": "營收獲利都 beat（優於預期），但上修 AI 資本支出讓市場擔心「花這麼多錢，賺得回來嗎」。財報好≠股價漲，重點常在 guidance。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Crude prices rose roughly 3%, with US benchmark oil climbing to about US$86.85 a barrel and Brent near US$95.47, as escalating geopolitical risk revived supply concerns, including threats to Red Sea shipping and attacks near the Strait of Hormuz.",
+    "q": "What pushed oil prices up about 3%?",
+    "options": [
+     "Higher oil production",
+     "Geopolitical risk threatening supply",
+     "Falling demand from airlines",
+     "A new oil discovery"
+    ],
+    "ans": 1,
+    "exp": "geopolitical risk（地緣政治風險）威脅供給→供給疑慮→油價漲。supply concerns 是油價新聞最常見的關鍵詞。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Bank of America has flipped its Federal Reserve call, now forecasting three 25-basis-point rate hikes in September, October and December 2026 that would lift the federal funds target range to 4.25%-4.50%. The reversal reflects the Fed's shift toward guarding against a second wave of inflation.",
+    "q": "What is Bank of America's new forecast for the Fed?",
+    "options": [
+     "Three rate cuts this year",
+     "Three rate hikes by December",
+     "No change for two years",
+     "Negative interest rates"
+    ],
+    "ans": 1,
+    "exp": "flip a call＝翻轉預測（原本估降息，改估升息三次）。basis point（bp）＝0.01%，25bp＝一碼。三次升息後利率到4.25%~4.50%。"
+   },
+   {
+    "cat": "reading",
+    "passage": "The Chung-Hua Institution for Economic Research (CIER) raised its 2026 Taiwan GDP growth forecast, citing exceptionally strong external demand led by electronics products, whose exports have jumped nearly 60% year-on-year and now account for close to 80% of total shipments.",
+    "q": "Why did CIER raise Taiwan's GDP forecast?",
+    "options": [
+     "Strong tourism",
+     "Booming electronics exports",
+     "Higher oil prices",
+     "A weaker currency"
+    ],
+    "ans": 1,
+    "exp": "external demand＝外部需求（出口）。電子出口年增近60%、占總出口近80%，出口強→上修GDP。year-on-year（yoy）＝與去年同期相比。"
+   },
+   {
+    "cat": "concept",
+    "q": "If the Fed turns hawkish and rates are expected to RISE, what usually happens to existing bond prices?",
+    "options": [
+     "They rise",
+     "They fall",
+     "Nothing changes",
+     "They double"
+    ],
+    "ans": 1,
+    "exp": "利率與債券價格反向：市場利率升，舊債的固定利息相對變差，價格就跌。這是債券投資第一原理，也是BofA警告「若升息三次，債股都承壓」的原因。"
+   },
+   {
+    "cat": "concept",
+    "q": "Taiwanese stocks like Nanya \"locked LIMIT-UP\". In Taiwan's market, limit-up means the stock…",
+    "options": [
+     "stopped trading forever",
+     "rose 10%, the maximum allowed in one day",
+     "fell 10%",
+     "was delisted"
+    ],
+    "ans": 1,
+    "exp": "台股漲跌幅限制±10%，漲到+10%鎖住叫漲停（limit-up），跌停是 limit-down。英文新聞寫台股常用這個詞，美股沒有這個制度。"
+   },
+   {
+    "cat": "concept",
+    "q": "Why is foreign investors turning from sellers to buyers watched so closely in Taiwan?",
+    "options": [
+     "They set the official exchange rate",
+     "Their flows are a key market-sentiment signal",
+     "They control the government",
+     "They pay higher taxes"
+    ],
+    "ans": 1,
+    "exp": "外資買賣超是台股情緒指標：連13天賣超後轉買，代表資金態度轉向。搭配「買盤分散在非電子股」可判斷是全面回補還是單一族群行情。"
+   },
+   {
+    "cat": "concept",
+    "q": "DRAM contract prices are forecast to rise 21% in one quarter. Which companies benefit most directly?",
+    "options": [
+     "Memory-chip makers",
+     "Airlines",
+     "Convenience stores",
+     "Construction firms"
+    ],
+    "ans": 0,
+    "exp": "合約價漲、供給又緊（產能轉去HBM/DDR5），記憶體廠（如南亞科等）最直接受惠。判斷框架：漲價→誰賣這個產品→誰受惠。"
+   },
+   {
+    "cat": "concept",
+    "q": "Rising oil prices can push up inflation mainly because…",
+    "options": [
+     "people drive less",
+     "transport and production costs rise and pass through to prices",
+     "banks print more money",
+     "stocks become cheaper"
+    ],
+    "ans": 1,
+    "exp": "油價→運輸、生產成本→轉嫁到物價，就是「輸入性通膨」。中經院因中東油價上漲把2026 CPI預測上修到約2.02%，正是這條傳導路徑。"
+   },
+   {
+    "cat": "concept",
+    "q": "Markets often react more to a company's GUIDANCE than to its reported results because…",
+    "options": [
+     "past numbers are usually wrong",
+     "stock prices reflect expectations about the future",
+     "guidance is required by law",
+     "results are secret"
+    ],
+    "ans": 1,
+    "exp": "股價反映的是「未來」預期：本季數字再好，若指引透露未來成本大增或成長放緩，股價照跌——Alphabet 這次就是教科書案例。"
+   },
+   {
+    "cat": "vocab",
+    "passage": "Taiwan's benchmark index rose 592.91 points to close at 44,826, extending a two-session rebound as electronics and memory stocks led the advance on turnover of about NT$983 billion.",
+    "q": "In this sentence, what does the word \"turnover\" mean?",
+    "options": [
+     "the total number of trades executed",
+     "the total monetary value of shares traded",
+     "the number of employees leaving a company",
+     "the rate at which inventory is replaced"
+    ],
+    "ans": 1,
+    "exp": "「turnover」在此指的是成交金額，約新台幣9830億，顯示市場流動性與資金活躍度。高成交額通常代表投資人對相關產業有高度關注，對股價推升有正向助力。"
+   },
+   {
+    "cat": "vocab",
+    "passage": "DRAM and NOR Flash names Nanya, Winbond and Macronix all locked limit-up, reflecting renewed bargain-hunting across the AI and memory supply chain.",
+    "q": "What does the term \"bargain-hunting\" mean in this context?",
+    "options": [
+     "seeking to buy assets at lower prices",
+     "searching for new suppliers",
+     "hunting for legal disputes",
+     "looking for high dividend yields"
+    ],
+    "ans": 0,
+    "exp": "\"bargain-hunting\" 意指投資人或資金在尋找價格被低估、可買進的標的，尤其在記憶體供應鏈中尋求較低成本的機會。此行為往往在需求上升時提升相關股價。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Electronics and memory stocks led the advance on turnover of about NT$983 billion.",
+    "q": "Which type of stocks were mentioned as leading the market advance?",
+    "options": [
+     "Financial",
+     "Electronics",
+     "Energy",
+     "Utilities"
+    ],
+    "ans": 1,
+    "exp": "電子與記憶體股是帶動成交量的主力，顯示科技板塊在本次上漲中扮演關鍵角色。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Foreign and mainland investors purchased a net NT$17.34 billion to end a 13-session selling streak.",
+    "q": "How much net did foreign and mainland investors buy?",
+    "options": [
+     "NT$10.00 billion",
+     "NT$17.34 billion",
+     "NT$31.94 billion",
+     "NT$5.00 billion"
+    ],
+    "ans": 1,
+    "exp": "外資與陸資合計淨買超 1,734 億新台幣，結束了連續 13 天的賣壓。"
+   },
+   {
+    "cat": "reading",
+    "passage": "Management said the pricing benefit will progressively show in revenue and profit from November.",
+    "q": "When does the company expect the pricing benefit to appear in its financial results?",
+    "options": [
+     "July",
+     "September",
+     "November",
+     "December"
+    ],
+    "ans": 2,
+    "exp": "公司預計從 11 月開始，價格上漲的效益會逐步反映在營收與獲利上。"
+   },
+   {
+    "cat": "reading",
+    "passage": "The FSC said its future supervision will focus on three areas: driving AI‑led technological transformation, guiding green‑finance investment, and building an all‑age financial system.",
+    "q": "Which of the following is NOT listed as a priority by the FSC?",
+    "options": [
+     "AI‑led technological transformation",
+     "Green‑finance investment",
+     "All‑age financial system",
+     "Cryptocurrency regulation"
+    ],
+    "ans": 3,
+    "exp": "監理機關的三大重點為 AI、綠色金融與全齡金融，並未提及加密貨幣相關規範。"
+   },
+   {
+    "cat": "reading",
+    "passage": "FSC chairman Peng Jin‑long announced the July rollout of \"financial giveback\" guidelines encouraging banks and insurers to share the fruits of strong earnings with society.",
+    "q": "What is the main purpose of the \"financial giveback\" guidelines?",
+    "options": [
+     "Increase bank profits",
+     "Encourage banks to share earnings with society",
+     "Reduce taxes",
+     "Promote offshore investments"
+    ],
+    "ans": 1,
+    "exp": "「金融回饋」指引旨在促使金融機構將盈餘成果回饋社會，提升公共利益。"
+   },
+   {
+    "cat": "concept",
+    "passage": "The three major institutional groups net‑bought NT$31.94 billion of Taiwan shares, with foreign and mainland investors purchasing a net NT$17.34 billion to end a 13‑session selling streak.",
+    "q": "When foreign investors record a net purchase of NT$17.34 billion after a long selling streak, what does this most directly signal to the market?",
+    "options": [
+     "A shift toward risk‑off sentiment",
+     "Increased confidence in local equities",
+     "Anticipation of a currency devaluation",
+     "Expectation of higher interest rates"
+    ],
+    "ans": 1,
+    "exp": "外資大幅買進顯示對台股的信心回升，屬於正向的資金流入訊號，通常會提升市場情緒。"
+   },
+   {
+    "cat": "concept",
+    "passage": "Taiwan's Ministry of Finance released its 2025 local‑tax statistical tables, offering the first full‑year picture under the \"differential house‑tax rate 2.0\" regime that raises rates on non‑owner‑occupied and idle homes.",
+    "q": "The \"differential house‑tax rate 2.0\" raises taxes on non‑owner‑occupied homes. According to basic supply‑demand theory, what is the likely short‑term response of owners of idle properties?",
+    "options": [
+     "They will hold the property longer",
+     "They will convert it to rental or sell",
+     "They will increase the purchase price",
+     "They will seek tax exemptions"
+    ],
+    "ans": 1,
+    "exp": "稅負上升會提高持有成本，業主通常會選擇出租或出售以降低稅金支出，進而增加市場供給。"
+   },
+   {
+    "cat": "concept",
+    "passage": "Bank of America reaffirmed a bullish view on the memory sector, forecasting third‑quarter DRAM contract prices will rise about 21% quarter‑on‑quarter as AI‑driven demand shows no sign of cooling.",
+    "q": "In a supply‑constrained DRAM market where contract prices are expected to jump 21%, what is the typical effect on manufacturers' profit margins?",
+    "options": [
+     "Margins shrink because of higher input costs",
+     "Margins expand as selling prices outpace cost growth",
+     "Margins stay unchanged",
+     "Margins become volatile with no clear direction"
+    ],
+    "ans": 1,
+    "exp": "價格大幅上漲而產能受限，廠商能以較高的售價覆蓋成本，因而提升毛利率。"
+   }
+  ]
+ }
 ]
